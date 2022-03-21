@@ -1,4 +1,4 @@
-# KaiLogs Methods
+# `KaiLogs.Logger` Class
 
 ### `.debug(message)`
 Prints to the console and logs as "DEBUG".
