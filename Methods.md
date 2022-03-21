@@ -72,7 +72,7 @@ logger.log(channel.name, message.author.username, message.content);
 ```
 
 ### `.save(name?)`
-Deletes a file.
+Saves a log file.
 | Parameter| Type | Description
 | ---------| ----------------| -----------
 | `name` optional | `string` | The name of the file. Saves as `Name-YYYY-MM-DD`
